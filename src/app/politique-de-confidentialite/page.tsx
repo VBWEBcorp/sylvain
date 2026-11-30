@@ -49,7 +49,7 @@ export default function PrivacyPage() {
             Politique de confidentialité
           </h1>
           <p className="mt-4 text-sm text-muted-foreground">
-            Dernière mise à jour : [JJ/MM/AAAA]
+            Dernière mise à jour : 30/11/2026
           </p>
 
           <article className="mt-10 space-y-10 text-sm leading-relaxed text-muted-foreground [&_h2]:font-display [&_h2]:text-lg [&_h2]:font-semibold [&_h2]:text-foreground [&_h3]:text-sm [&_h3]:font-semibold [&_h3]:text-foreground">
@@ -181,9 +181,9 @@ export default function PrivacyPage() {
                     </tr>
                     <tr>
                       <td className="py-2.5 pr-4">Hébergement</td>
-                      <td className="py-2.5 pr-4">[Vercel / OVH / autre - à compléter]</td>
+                      <td className="py-2.5 pr-4">Netlify, Inc. (hébergement du site)</td>
                       <td className="py-2.5 pr-4">Hébergement du site et des API</td>
-                      <td className="py-2.5">[À compléter]</td>
+                      <td className="py-2.5">USA (clauses contractuelles types)</td>
                     </tr>
                     <tr>
                       <td className="py-2.5 pr-4">Base de données</td>
